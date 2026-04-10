@@ -21,6 +21,7 @@ Los párrafos después de cada tabla resumen hallazgos adicionales registrados d
 | Fuentes upstream | Sistema ERP — módulo ventas | Sin lineage documentado |
 | Última revisión de SLA | — | Sin SLA definido |
 
+**Hallazgos de auditoría:**
 Dos KPIs críticos — _margen operativo neto_ y _precio promedio ponderado_ — tienen fórmulas distintas en este datamart y en un reporte paralelo que BU5 construyó de forma independiente porque no confiaba en la latencia del dato oficial. Ambos equipos los usan para reportar al Comité Directivo y ambos creen que su versión es la oficial. No hay definición arbitrada ni documentada en el catálogo para estos dos KPIs.
 
 ---
@@ -40,6 +41,7 @@ Dos KPIs críticos — _margen operativo neto_ y _precio promedio ponderado_ —
 | SLA documentado | Ninguno | Ninguno |
 | Documentación en catálogo | No existe | No existe |
 
+**Hallazgos de auditoría:**
 Durante el incidente del mes pasado, las dos versiones del KPI divergieron 5.1 puntos porcentuales durante 18 horas. BU8 (Planeación) usa la versión de la capa analítica (Fuente B) como feature del modelo de forecast (Asset 3). El Líder Técnico de BU2 cree que la versión MES es la oficial; BU8 nunca lo sabe. No hay acuerdo documentado ni escalado previo entre ambas BUs.
 
 ---
@@ -59,6 +61,7 @@ Durante el incidente del mes pasado, las dos versiones del KPI divergieron 5.1 p
 | Estado en catálogo | — | "borrador — no usar en producción". Gerente BU8 desconoce este estado |
 | Proyecto de cómputo | Activo | En revisión de costos — cierre propuesto para el mes 6 |
 
+**Hallazgos de auditoría:**
 BU8 usa este modelo semanalmente para comprometer inventario y emitir órdenes de compra. El Gerente de BU8 no sabe que el catálogo lo marca como "borrador". Nadie conoce la lógica interna del modelo porque el código fuente está en el repositorio personal del analista que se fue hace 5 meses, sin acceso activo. El modelo depende de tablas del módulo ERP que se congelarán en el mes 2 de la migración. Si el modelo falla silenciosamente durante ese período, las órdenes de compra de la siguiente semana se emiten con proyecciones desactualizadas sin que nadie lo detecte.
 
 ---
@@ -78,6 +81,7 @@ BU8 usa este modelo semanalmente para comprometer inventario y emitir órdenes d
 | Columna _tipo\_separacion_ | Activa | Eliminada silenciosamente hace 2 meses en actualización del sistema fuente |
 | Última revisión de permisos | — | Hace más de 14 meses |
 
+**Hallazgos de auditoría:**
 La cuenta de servicio compartida impide identificar individualmente quién accede al reporte. 4 de los 9 accesos registrados no tienen persona asociada. Hace 2 meses, una actualización del sistema fuente eliminó silenciosamente la columna _tipo\_separacion_. El reporte la muestra vacía desde entonces; los usuarios asumen que no hubo separaciones en ese período y no lo han reportado. Esta columna es el insumo del KPI de rotación voluntaria que el Comité Directivo revisa en su junta mensual. El Gerente RH desconoce ambas situaciones.
 
 ---
@@ -116,4 +120,5 @@ La cuenta de servicio compartida impide identificar individualmente quién acced
 | Documentación | Ninguna | Ninguna |
 | Estado en catálogo | No registrado | No registrado |
 
+**Hallazgos de auditoría:**
 El mismo Gerente que reclama ownership de Asset 1 y Asset 6 no ha abierto ninguno de los dos en 54 días. El conector técnico al sistema legacy fue construido por el mismo analista que construyó el modelo del Asset 3 — quien ya no está en la organización. Si el conector se rompe, nadie puede repararlo. Los datos tienen 13 meses de desactualización, lo que hace al dashboard inservible para cualquier decisión actual. Sin embargo, el Gerente mantiene la clasificación P1 argumentando "lo presentamos en la revisión anual del año pasado".

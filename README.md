@@ -90,12 +90,12 @@ El candidato define qué atributos debe tener un asset para considerarse "gobern
 
 ### 7. Roadmap ilustrativo de un asset
 
-El candidato selecciona **un asset del inventario** y construye su roadmap de gobernanza y modernización como caso ilustrativo. El objetivo no es cubrir todos los assets ni anclar el plan a fechas: es demostrar cómo razona las fases conceptuales, los criterios de avance y las dependencias de un asset concreto. El entregable incluye:
+El candidato selecciona **un asset del inventario** y construye su roadmap de gobernanza y modernización como caso ilustrativo. El objetivo no es cubrir todos los assets ni anclar el plan a fechas: es demostrar **cómo se transforma el análisis y diseño de los entregables anteriores en un plan de trabajo ejecutable** para un asset concreto. No se evalúa gestión de equipo — se evalúa la metodología para llevar un asset desde su estado actual hasta "gobernado y listo para modernizarse". El entregable incluye:
 
 * **Criterio de priorización** — el candidato declara el criterio con el que ordenaría todos los assets para saber por cuál empezar. Este criterio debe ser aplicable a cualquier asset del inventario, no solo al elegido. Por limitaciones de tiempo del ejercicio, la selección del asset a desarrollar puede ser libre — lo que se evalúa es que el criterio sea coherente, explícito y aplicable.
 * **Fases del asset** — qué etapas conceptuales debe atravesar el asset desde su estado actual hasta estar "gobernado y listo para modernizarse" según el Way of Working del Entregable 6. Las fases son definidas por el candidato — no hay una secuencia predefinida correcta.
 * **Criterios de entrada y salida por fase** — qué condiciones deben cumplirse para entrar a cada fase y para darla por completada. Estos criterios deben ser verificables, no declarativos.
-* **Dependencias que condicionan la secuencia** — qué debe resolverse antes de que este asset pueda avanzar, ya sea en otros assets, en el equipo, en stakeholders o en la plataforma. El candidato nombra esas dependencias y explica cómo impactan la secuencia.
+* **Dependencias que condicionan la secuencia** — qué debe resolverse antes de que este asset pueda avanzar, ya sea en otros assets, en stakeholders o en la plataforma. El candidato nombra esas dependencias y explica cómo impactan la secuencia.
 * **Qué queda fuera del scope de este roadmap** — qué trabajo relacionado con el asset el candidato decide no abordar en esta propuesta, y por qué.
 
 ---
