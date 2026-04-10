@@ -1,6 +1,6 @@
 # Anexo A — Contexto del Escenario
 
-Este anexo contiene el contexto completo para la prueba práctica del Data Product Owner. Incluye la descripción de la organización, la plataforma de datos actual, el equipo disponible y las posturas de los stakeholders clave.
+Este anexo contiene el contexto completo para la prueba práctica del Data Product Owner. Incluye la descripción de la organización, la plataforma de datos actual y las posturas de los stakeholders clave.
 
 ---
 
@@ -47,17 +47,6 @@ Cada noche se ejecutan **~320 jobs de replicación** operados por un equipo de 2
 **Herramientas de observabilidad disponibles:**
 
 El equipo cuenta con **Datadog** para monitoreo de pipelines e infraestructura. Actualmente tiene alertas básicas de disponibilidad configuradas para los jobs nocturnos, pero no hay métricas de calidad de datos ni SLAs instrumentados. Cualquier propuesta de medición de SLAs desde el día 1 puede apalancarse en Datadog.
-
----
-
-## Equipo disponible para la Fase 0
-
-| Rol | Disponibilidad | Restricción |
-| --- | --- | --- |
-| **Ingeniero de Datos Lead** | Completa para F0 y F1 | Referente técnico principal del DPO |
-| **Ingeniero de Datos (observabilidad)** | Disponible hasta mediados del mes 3 | Entra a licencia médica por 4 semanas a partir del mes 3 |
-| **Ingeniero de Datos (pipelines)** | No disponible hasta fin del mes 2 | Bloqueado 100% en migración ERP |
-| **Data Product Owner (candidato)** | Completa | Sin equipo propio asignado aún |
 
 ---
 

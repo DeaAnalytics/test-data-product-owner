@@ -44,7 +44,7 @@ El candidato entra como Data Product Owner en esa Fase 0. El estado actual de la
 
 El candidato trabaja con los materiales de referencia:
 
-* [**Anexo A: Contexto del Escenario**](anexo-a-contexto.md) — Organización (8 BUs), plataforma actual, equipo disponible y posturas de stakeholders
+* [**Anexo A: Contexto del Escenario**](anexo-a-contexto.md) — Organización (8 BUs), plataforma actual y posturas de stakeholders
 * [**Anexo B: Inventario de Assets**](anexo-b-inventario.md) — 6 assets con información declarada vs. observable
 
 ---
