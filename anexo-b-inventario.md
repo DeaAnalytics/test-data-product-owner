@@ -2,6 +2,8 @@
 
 Este anexo contiene los 6 assets del inventario entregado al candidato. Cada asset presenta **información declarada** (lo que el stakeholder reporta) e **información observable** (lo que los logs, el catálogo y las auditorías muestran). El candidato recibe ambas columnas y debe analizar las brechas.
 
+Los párrafos después de cada tabla resumen hallazgos adicionales registrados durante la auditoría inicial de cada asset. Esta información también forma parte del inventario entregado.
+
 ---
 
 ## Asset 1 — Datamart de rentabilidad por cliente

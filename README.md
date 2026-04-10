@@ -1,4 +1,4 @@
-> **Instrucción:** Haz un fork de este repositorio y envía tu entregable antes de la sesión de revisión.
+> **Instrucción:** Haz un fork de este repositorio, sube tu documento de trabajo y material de apoyo al fork, y envía el link al Gerente Data Platform antes de la sesión de revisión.
 
 # Prueba Práctica — Data Product Owner
 
@@ -18,10 +18,10 @@ No se evalúa conocimiento de herramientas. Se evalúa **juicio de producto**: c
 
 | Campo | Valor |
 | --- | --- |
-| **Formato del entregable** | Un documento de trabajo (Word, Notion, Confluence, PDF — a elección del candidato) más un material de apoyo para la sesión de revisión presencial (slides, Miro, Figma o equivalente — máximo 15 láminas). Ambos entregables se envían juntos antes de la sesión. |
-| **Envío** | Al Gerente Data Platform por correo o link compartido |
+| **Formato del entregable** | Un documento de trabajo (Word, Notion, Confluence, PDF — a elección del candidato) más un material de apoyo para la sesión de revisión presencial (slides, Miro, Figma o equivalente — máximo 15 láminas). |
+| **Envío** | Haz un fork de este repositorio, sube ambos entregables al fork y envía el link al Gerente Data Platform antes de la sesión. |
 
-> No hay formato impuesto para el documento de trabajo. El candidato elige cómo organizar y presentar su análisis. El criterio es que sea defendible, coherente y ejecutable con las restricciones reales del equipo.
+> No hay formato impuesto para el documento de trabajo. El candidato elige cómo organizar y presentar su análisis. El criterio es que sea defendible, coherente y ejecutable.
 
 ---
 
